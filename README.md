@@ -1,7 +1,3 @@
-##Dashboard Preview
-![Dashboard]
-(Screenshot%202026-07-01%20213042.png)
-
 # IBM HR Analytics Employee Attrition Dashboard
 
 ## Overview
